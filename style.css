@@ -1,0 +1,5 @@
+body { background: #f9fafb; color: #333; }
+.circle { width: 100px; height: 100px; border-radius: 50%; background: #ddd; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; color: #666; }
+.hero { margin-top: 2rem; }
+.card { border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+footer { background: #fff; }
